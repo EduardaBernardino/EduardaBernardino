@@ -35,7 +35,6 @@ Estatística, análise exploratória e fundamentos de Machine Learning, aprofund
 **Estatística e ML:** análise exploratória · fundamentos de Machine Learning
 
 
-## Skills
 <div style="display: inline-block">
     <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
     <img alt="Pandas" src="https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"/>
