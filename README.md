@@ -2,27 +2,30 @@
 
 **Analista de Dados | Power BI · SQL · Python · Databricks**
 
-Atuo com análise de dados, construção de indicadores e geração de insights para a solução de problemas de negócio. Tenho experiência em análise estratégica, estruturação de problemas, levantamento de requisitos, automação de processos de ETL/ELT, modelagem dimensional e criação de dashboards. Invisto em investigar bases complexas para diagnosticar problemas e suas causas, identificar padrões e tendências e transformar isso em soluções e decisões de negócio.
-
+Transformo dados em decisões de negócio: do levantamento de requisitos e do tratamento das bases à automação de pipelines e à entrega de dashboards e indicadores.
 
 
 ## O que eu faço
 
-**📊 Análise e inteligência de negócio**
+** Análise e inteligência de negócio**
 Estudos que cruzam bases para responder perguntas concretas
 
-**⚙️ Engenharia e automação de dados**
-Pipelines que mantêm os dados atualizados sem trabalho manual: coletores em Python (web scraping), cargas idempotentes com MERGE no SQL Server, agendamento com PowerShell e Task Scheduler, e integrações via APIs e Power Automate.
+** Engenharia e automação de dados**
+Pipelines que mantêm os dados atualizados sem trabalho manual: coletores em Python (web scraping), cargas com MERGE no SQL Server, agendamento com PowerShell e Task Scheduler, e integrações via APIs e Power Automate.
 
-**🧱 Modelagem e BI**
-Modelagem dimensional (Star Schema), medidas em DAX e dashboards em Power BI : indicadores de pricing, retenção e acompanhamento de metas.
+** Modelagem e BI**
+Modelagem dimensional (Star Schema), medidas em DAX e dashboards em Power BI : indicadores de pricing, retenção de carteira e acompanhamento de metas.
 
-**☁️ Plataformas de dados**
-Consulta e estruturação de dados em Databricks (SQL, Python e PySpark) e Azure, com organização em camadas (Medallion) para garantir qualidade e reutilização.
+** Plataformas de dados**
+Consulta e estruturação de dados no Databricks (SQL, Python e PySpark) e Azure, com organização em camadas (Medallion) para garantir qualidade e reutilização.
 
-**🧪 Base em ciência de dados**
+** Base em ciência de dados**
 Estatística, análise exploratória e fundamentos de Machine Learning, aprofundados na pós-graduação em Ciência de Dados (Unicamp).
 
+
+## Contato
+
+[LinkedIn](link) · eduardabernardinoo06@gmail.com
 
 
 ## Tecnologias
