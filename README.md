@@ -1,4 +1,4 @@
-### Olá, tudo bem?
+# Olá, eu sou a Eduarda 👋
 
 ### Sou profissional de dados com experiência na transformação, integração e análise de dados para apoiar decisões de negócio, otimizar processos e gerar eficiência operacional. Atuo na interseção entre Data Science, Analytics Engineering e Business Intelligence, combinando estatística, programação, modelagem de dados e visão de negócio para desenvolver soluções orientadas a resultados.
 
