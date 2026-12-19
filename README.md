@@ -7,8 +7,7 @@ Transformo dados em decisões de negócio: do levantamento de requisitos e do tr
 
 ## O que eu faço
 
-**Análise e inteligência de negócio**
-
+**Análise e inteligência de negócio:**
 Estudos que cruzam bases para responder perguntas concretas
 
 **Engenharia e automação de dados**
