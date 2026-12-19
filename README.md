@@ -10,20 +10,16 @@ Transformo dados em decisões de negócio: do levantamento de requisitos e do tr
 **Análise e inteligência de negócio:**
 Estudos que cruzam bases para responder perguntas concretas
 
-**Engenharia e automação de dados**
-
+**Engenharia e automação de dados:**
 Pipelines que mantêm os dados atualizados sem trabalho manual: coletores em Python (web scraping), cargas com MERGE no SQL Server, agendamento com PowerShell e Task Scheduler, e integrações via APIs e Power Automate.
 
-**Modelagem e BI**
+**Modelagem e BI:**
+Modelagem dimensional (Star Schema), medidas em DAX e dashboards em Power BI : indicadores de pricing, retenção de carteira e market share.
 
-Modelagem dimensional (Star Schema), medidas em DAX e dashboards em Power BI : indicadores de pricing, retenção de carteira e acompanhamento de metas.
-
-**Plataformas de dados**
-
+**Plataformas de dados:**
 Consulta e estruturação de dados no Databricks (SQL, Python e PySpark) e Azure, com organização em camadas (Medallion) para garantir qualidade e reutilização.
 
-**Base em ciência de dados**
-
+**Base em ciência de dados:**
 Estatística, análise exploratória e fundamentos de Machine Learning, aprofundados na pós-graduação em Ciência de Dados (Unicamp).
 
 
