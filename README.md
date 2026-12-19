@@ -28,7 +28,7 @@ Estatística, análise exploratória e fundamentos de Machine Learning, aprofund
 [LinkedIn](link) · eduardabernardinoo06@gmail.com
 
 
-## Tecnologias
+## Tecnologias/Skills
 **Linguagens e dados:** SQL · Python (Pandas, NumPy) · PySpark
 
 **BI:** Power BI · DAX · Excel
