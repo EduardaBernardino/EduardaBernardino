@@ -2,21 +2,15 @@
 
 **Analista de Dados | Power BI · SQL · Python · Databricks**
 
-### Sou profissional de dados com experiência na transformação, integração e análise de dados para apoiar decisões de negócio, otimizar processos e gerar eficiência operacional. Atuo na interseção entre Data Science, Analytics Engineering e Business Intelligence, combinando estatística, programação, modelagem de dados e visão de negócio para desenvolver soluções orientadas a resultados.
+Transformo dados em decisões de negócio: do levantamento de requisitos e do tratamento das bases à automação de pipelines e à entrega de dashboards. Atualmente cursando pós-graduação em Ciência de Dados na Unicamp.
 
 
-### Possuo experiência com Python, SQL, Pandas, NumPy, Scikit-learn, Power BI, DAX, ETL/ELT, APIs, Databricks e modelagem de dados, atuando desde a preparação e exploração dos dados até a construção de modelos, indicadores, dashboards e soluções analíticas. Também possuo conhecimentos em estatística, Machine Learning e visualização de dados.
 
-
-### Atualmente, estou aprofundando minha especialização em Ciência de Dados e Inteligência Artificial na Unicamp, com foco em Machine Learning, análises avançadas e aplicação de técnicas de dados na resolução de problemas reais. Busco atuar em projetos que conectem dados, tecnologia e negócio, contribuindo para a construção de soluções escaláveis, confiáveis e orientadas à tomada de decisão.
-
-
-### Habilidades:  Analytics Engineering • Data Science & Machine Learning • Data Modeling • SQL • Python • Power BI & DAX • ETL/ELT • APIs • Data Governance • Data Quality • Business Intelligence
-
-[![Blog](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduarda-bernardino-b061a6213/) [![Social](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EduardaBernardino )   [![Contact](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](eduardabernardinoo06@gmail.com)
-
-
-![Eduarda GitHub stats](https://github-readme-stats.vercel.app/api?username=EduardaBernardino&show_icons=true&theme=tokyonight)
+## Tecnologias
+**Linguagens e dados:** SQL · Python (Pandas, NumPy) · PySpark
+**BI:** Power BI · DAX · Excel
+**Engenharia:** Databricks · Azure · APIs · Power Automate
+**Estatística e ML:** análise exploratória · fundamentos de Machine Learning
 
 
 ## Skills
