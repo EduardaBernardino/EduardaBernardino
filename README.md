@@ -7,7 +7,7 @@ Transformo dados em decisões de negócio: do levantamento de requisitos e do tr
 
 
 ## Tecnologias
-**Linguagens e dados: ** SQL · Python (Pandas, NumPy) · PySpark
+**Linguagens e dados:** SQL · Python (Pandas, NumPy) · PySpark
 
 **BI:** Power BI · DAX · Excel
 
