@@ -1,61 +1,41 @@
 # Olá, eu sou a Eduarda 👋
 
-**Analista de Dados | Power BI · SQL · Python · Databricks**
+**Analytics Engineer | Engenheira de Dados · SQL · Python · PySpark · Databricks**
 
-Transformo dados em decisões de negócio: do levantamento de requisitos e do tratamento das bases à automação de pipelines e à entrega de dashboards e indicadores.
-
+Construo pipelines e modelos de dados que transformam fontes dispersas em bases confiáveis para análise e tomada de decisão. Pós-graduanda em Ciência de Dados e Inteligência Artificial pela Unicamp.
 
 ## O que eu faço
 
-**Análise e inteligência de negócio:**
-Estudos que cruzam bases para responder perguntas concretas
+- **Ingestão e integração:** coleta com web scraping e APIs REST, pipelines ETL/ELT e cargas incrementais.
+- **Transformação e modelagem:** arquitetura Medallion, modelagem dimensional (Star Schema) e conceitos de Data Warehouse e Lakehouse.
+- **Automação:** rotinas com PowerShell, Task Scheduler e Power Automate.
+- **Entrega analítica:** modelagem tabular, DAX e dashboards em Power BI.
 
-**Engenharia e automação de dados:**
-Pipelines que mantêm os dados atualizados sem trabalho manual: coletores em Python (web scraping), cargas com MERGE no SQL Server, agendamento com PowerShell e Task Scheduler, e integrações via APIs e Power Automate.
+## Projetos em destaque
 
-**Modelagem e BI:**
-Modelagem dimensional (Star Schema), medidas em DAX e dashboards em Power BI : indicadores de pricing, retenção de carteira e market share.
+| Projeto | O que faz | Stack |
+| --- | --- | --- |
+| [Pipeline de cotações agrícolas](https://github.com/EduardaBernardino/AutomacaoBI_CotacaoSoja) | Coleta, normaliza e faz carga incremental com MERGE, em execução agendada | Python, SQL Server, PowerShell |
+| [Integração Salesforce → Power BI](https://github.com/EduardaBernardino/Automacao_PowerBI) | Extrai, trata e carrega dados, com agendamento e logs | Python, APIs REST, SQL Server |
+| [Automação de mensagens](https://github.com/EduardaBernardino/Mensagem_Automatica_Whatsapp) | Integra o WhatsApp Web ao n8n via servidor REST | Node.js, Express, n8n |
 
-**Plataformas de dados:**
-Consulta e estruturação de dados no Databricks (SQL, Python e PySpark) e Azure, com organização em camadas (Medallion) para garantir qualidade e reutilização.
+## Tecnologias
 
-**Base em ciência de dados:**
-Estatística, análise exploratória e fundamentos de Machine Learning, aprofundados na pós-graduação em Ciência de Dados (Unicamp).
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firestore-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 ## Contato
 
-[LinkedIn](link) · eduardabernardinoo06@gmail.com
-
-
-## Tecnologias/Skills
-**Linguagens e dados:** SQL · Python (Pandas, NumPy) · PySpark
-
-**BI:** Power BI · DAX · Excel
-
-**Engenharia:** Databricks · Azure · APIs · Power Automate
-
-**Estatística e ML:** análise exploratória · fundamentos de Machine Learning
-
-
-<div style="display: inline-block">
-    <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-    <img alt="Pandas" src="https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"/>
-    <img alt="NumPy" src="https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white"/>
-    <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-    <img alt="Databricks" src="https://img.shields.io/badge/Databricks-%23FF3621.svg?style=for-the-badge&logo=databricks&logoColor=white"/>
-    <img alt="Apache Spark" src="https://img.shields.io/badge/apachespark-%23E25A1C.svg?style=for-the-badge&logo=apachespark&logoColor=white"/>
-    <img alt="Snowflake" src="https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white"/>
-    <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-    <img alt="MySQL" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"/>
-    <img alt="SQLite" src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
-    <img alt="Firebase" src="https://img.shields.io/badge/firebase-%23DD2C00.svg?style=for-the-badge&logo=firebase&logoColor=white"/>
-    <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white"/>
-    <img alt="Excel" src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-    <img alt="n8n" src="https://img.shields.io/badge/n8n-%23EA4B71.svg?style=for-the-badge&logo=n8n&logoColor=white"/>
-    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-    <img alt="HTML" src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white"/>
-    <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-    <img alt="Swift" src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white"/>
-    <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-</div>
+[LinkedIn](https://www.linkedin.com/in/eduarda-bernardino-b061a6213/) · [E-mail](mailto:eduardabernardinoo06@gmail.com)
